@@ -52,6 +52,7 @@ AI agents are autonomous systems that perceive, reason, and act to achieve goals
 - [MCP (Model Context Protocol)](https://modelcontextprotocol.io) — Anthropic's open standard for AI tool connectivity
 - [LangChain Tools](https://python.langchain.com/docs/integrations/tools/) — 100+ pre-built tools
 - [Composio](https://composio.dev) — 150+ tool integrations for agents
+- [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp-clients) — Connect an assistant to social accounts for drafting and scheduling posts via OAuth.
 - [E2B](https://e2b.dev) — Secure code execution sandbox for agents
 
 ## Multi-Agent Systems
